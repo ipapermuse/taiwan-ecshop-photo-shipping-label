@@ -4,6 +4,8 @@
 By iPaper® / iPapershop, Taichung, Taiwan — https://ipapershop.com.tw
 台中逢甲 iPaper® 獨立書店。
 
+![workflow](workflow.png)
+
 TL;DR: Owner photographs a packing slip. AI reads the order, gets the carrier code in ECShop, vector-crops the waybill PDF, and prints it 1:1 on a Brother QL-700. No rasterizing, no compression, no scaling.
 店主拍出貨單，AI 查訂單、取寄貨編號、PDF 向量裁切、QL-700 原尺寸列印。不轉圖、不壓縮、不縮放。
 
