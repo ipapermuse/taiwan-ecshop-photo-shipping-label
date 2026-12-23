@@ -1,0 +1,3 @@
+Photo a packing slip, AI prints the shipping label. Taiwan ECShop + Brother QL-700 vector PDF, no rasterizing. Est. save 4-8 min/order.
+拍照出貨單，AI印標籤。台灣ECShop向量PDF不轉圖，每筆預估省4-8分鐘。
+https://github.com/ipapermuse/taiwan-ecshop-photo-shipping-label
