@@ -1,8 +1,6 @@
 # Taiwan ECShop Photo-to-Shipping Label Automation
 # 台灣 ECShop 拍照出貨標籤自動化
 
-By iPaper® / iPapershop, Taichung, Taiwan — https://ipapershop.com.tw
-台中逢甲 iPaper® 獨立書店。
 
 ![workflow](workflow.gif)
 
@@ -38,3 +36,5 @@ Topics: taiwan, ecshop, ecpay, shipping-label, brother-ql700, vector-pdf, barcod
 ## Estimated time saved / 預計節省時間
 Estimate, not measured guarantee: manual lookup + waybill + print about 5-10 min/order; photo workflow about 1-2 min/order plus owner final confirm. Saving about 4-8 min/order. For 83 orders shipped in one batch, about 5.5-11 hours saved.
 預估非保證：手工作業查單、取號、印標約每筆5-10分鐘；拍照流程約每筆1-2分鐘加店主最後確認。每筆省約4-8分鐘；一批83筆約省5.5-11小時。
+
+Contact: ipaper@muse.ai
